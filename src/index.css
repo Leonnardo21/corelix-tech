@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  /* Cores customizadas */
+  --color-brand-blue: #2563eb;
+  --color-brand-dark: #0f172a;
+  --color-brand-lightGray: #e2e8f0;
+  --color-brand-gray: #94a3b8;
+  --color-brand-black: #020617;
+  --color-brand-white: #ffffff;
+  --color-brand-danger: #e11d48;
+}
